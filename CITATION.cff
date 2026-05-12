@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Pali LLM Error Audit Reproducibility Package"
+message: "If you use this package, cite the associated article and repository release."
+type: dataset
+authors:
+  - family-names: Metzger
+    given-names: Máté
+  - family-names: Phophichit
+    given-names: Nadnapang
+  - family-names: Dhammahaso
+    given-names: Hansa
+repository-code: "https://github.com/MateMetzger/pali-llm-error-audit"
+license: "MIT"

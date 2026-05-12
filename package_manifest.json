@@ -1,0 +1,174 @@
+{
+  "name": "Pali LLM error audit reproducibility package",
+  "description": "Copyright-conscious reproducibility artifacts for the Pali LLM translation error-audit paper.",
+  "built_at": "2026-05-12T09:11:18.576166+00:00",
+  "planned_public_repository": "https://github.com/MateMetzger/pali-llm-error-audit",
+  "excluded": [
+    "data/test_set.json: contains full Pali passages and aligned human reference translations",
+    "data/reference_embeddings.npz: embeddings derived from full human reference translations",
+    "classical_error_survey/validation_set/*_blinded.json: unsanitized files contain Pali, references, and candidate translations",
+    "classical_error_survey/result_set/*_blinded.json: unsanitized files contain Pali, references, and candidate translations",
+    "classical_error_survey/**/judge_outputs/*.json: unsanitized judge outputs contain Pali, references, candidate translations, and free-text evidence",
+    "results/outlier_reviews/*.json: contains full Pali, human references, and model output snippets",
+    "source and aligned reference files: raw copyright-sensitive source materials",
+    "suttacentral_data/: raw upstream source repository rather than a sanitized package artifact"
+  ],
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "bytes": 428
+    },
+    {
+      "path": "DATA_AVAILABILITY.md",
+      "bytes": 2238
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1318
+    },
+    {
+      "path": "README.md",
+      "bytes": 2833
+    },
+    {
+      "path": "REPRODUCING.md",
+      "bytes": 762
+    },
+    {
+      "path": "build_package.py",
+      "bytes": 20525
+    },
+    {
+      "path": "code/analyze_results.py",
+      "bytes": 32906
+    },
+    {
+      "path": "code/create_author_validation_set.py",
+      "bytes": 12586
+    },
+    {
+      "path": "code/create_result_set.py",
+      "bytes": 9798
+    },
+    {
+      "path": "code/pipeline/align.py",
+      "bytes": 21391
+    },
+    {
+      "path": "code/pipeline/filter_corpus_v2.py",
+      "bytes": 29921
+    },
+    {
+      "path": "code/pipeline/verify_alignment.py",
+      "bytes": 19567
+    },
+    {
+      "path": "code/run_validation_judge.py",
+      "bytes": 18964
+    },
+    {
+      "path": "code/scripts/benchmark_embed_references.py",
+      "bytes": 8406
+    },
+    {
+      "path": "code/scripts/benchmark_evaluate.py",
+      "bytes": 23218
+    },
+    {
+      "path": "code/scripts/benchmark_translate.py",
+      "bytes": 30019
+    },
+    {
+      "path": "metadata/metadata.json",
+      "bytes": 88843
+    },
+    {
+      "path": "metadata/passage_manifest.csv",
+      "bytes": 60863
+    },
+    {
+      "path": "metadata/reference_embeddings_meta.json",
+      "bytes": 27446
+    },
+    {
+      "path": "results/adjudication/author_validation_set_300_manifest.json",
+      "bytes": 78989
+    },
+    {
+      "path": "results/adjudication/author_validation_set_300_sanitized.json",
+      "bytes": 330112
+    },
+    {
+      "path": "results/adjudication/result_set_gt_1_5_manifest.json",
+      "bytes": 294090
+    },
+    {
+      "path": "results/adjudication/result_set_gt_1_5_sanitized.json",
+      "bytes": 1010908
+    },
+    {
+      "path": "results/adjudication/result_set_judges/deepseek-deepseek-v4-pro_result_set_gt_1_5_sanitized.json",
+      "bytes": 1552226
+    },
+    {
+      "path": "results/adjudication/result_set_judges/moonshotai-kimi-k2.6_result_set_gt_1_5_sanitized.json",
+      "bytes": 1550145
+    },
+    {
+      "path": "results/adjudication/result_set_judges/qwen-qwen3.6-max-preview_result_set_gt_1_5_sanitized.json",
+      "bytes": 1550526
+    },
+    {
+      "path": "results/adjudication/validation_judges/deepseek-deepseek-v4-pro_validation_300_sanitized.json",
+      "bytes": 391054
+    },
+    {
+      "path": "results/adjudication/validation_judges/moonshotai-kimi-k2.6_validation_300_sanitized.json",
+      "bytes": 390525
+    },
+    {
+      "path": "results/adjudication/validation_judges/qwen-qwen3.6-max-preview_validation_300_sanitized.json",
+      "bytes": 390629
+    },
+    {
+      "path": "results/analysis/results_summary.json",
+      "bytes": 89776
+    },
+    {
+      "path": "results/analysis/results_tables.md",
+      "bytes": 6201
+    },
+    {
+      "path": "results/evaluations/anthropic-claude-sonnet-4.6_reasoning-none_eval.json",
+      "bytes": 1019547
+    },
+    {
+      "path": "results/evaluations/google-gemini-3.1-pro-preview_reasoning-none_eval.json",
+      "bytes": 1018627
+    },
+    {
+      "path": "results/evaluations/openai-gpt-5.5_reasoning-none_eval.json",
+      "bytes": 1019274
+    },
+    {
+      "path": "results/evaluations/x-ai-grok-4.3_reasoning-none_eval.json",
+      "bytes": 1019005
+    },
+    {
+      "path": "results/translations/anthropic-claude-sonnet-4.6_reasoning-none.json",
+      "bytes": 853109
+    },
+    {
+      "path": "results/translations/google-gemini-3.1-pro-preview_reasoning-none.json",
+      "bytes": 728407
+    },
+    {
+      "path": "results/translations/openai-gpt-5.5_reasoning-none.json",
+      "bytes": 844608
+    },
+    {
+      "path": "results/translations/x-ai-grok-4.3_reasoning-none.json",
+      "bytes": 819428
+    }
+  ]
+}

@@ -1,0 +1,2897 @@
+{
+  "automatic_metrics": {
+    "openai/gpt-5.5": {
+      "label": "GPT-5.5",
+      "sim_best": 0.9365331261298235,
+      "normalized_drift": 1.1067235354717861,
+      "length_ratio": 1.0882829569821983,
+      "comet_avg": 0.7188120621501229,
+      "gt_1_5": 224,
+      "gt_2_0": 84,
+      "band_counts": {
+        "1.0-1.5": 620,
+        "1.5-2.0": 140,
+        "0.0-1.0": 856,
+        "2.0-3.0": 64,
+        ">3.0": 20
+      }
+    },
+    "anthropic/claude-sonnet-4.6": {
+      "label": "Claude Sonnet 4.6",
+      "sim_best": 0.9360920640300302,
+      "normalized_drift": 1.1717203601796484,
+      "length_ratio": 1.1021981447775686,
+      "comet_avg": 0.716225081138751,
+      "gt_1_5": 302,
+      "gt_2_0": 112,
+      "band_counts": {
+        "0.0-1.0": 742,
+        "1.0-1.5": 656,
+        "1.5-2.0": 190,
+        "2.0-3.0": 94,
+        ">3.0": 18
+      }
+    },
+    "google/gemini-3.1-pro-preview": {
+      "label": "Gemini 3.1 Pro",
+      "sim_best": 0.946612909190795,
+      "normalized_drift": 1.1506956225469673,
+      "length_ratio": 0.942339069223134,
+      "comet_avg": 0.728291431040156,
+      "gt_1_5": 257,
+      "gt_2_0": 80,
+      "band_counts": {
+        "0.0-1.0": 700,
+        "1.0-1.5": 743,
+        "2.0-3.0": 76,
+        "1.5-2.0": 177,
+        ">3.0": 4
+      }
+    },
+    "x-ai/grok-4.3": {
+      "label": "Grok 4.3",
+      "sim_best": 0.9275471371412277,
+      "normalized_drift": 1.3894153199988954,
+      "length_ratio": 1.0560631596592627,
+      "comet_avg": 0.699587207804708,
+      "gt_1_5": 420,
+      "gt_2_0": 201,
+      "band_counts": {
+        "1.5-2.0": 219,
+        "1.0-1.5": 611,
+        "2.0-3.0": 119,
+        "0.0-1.0": 669,
+        ">3.0": 82
+      }
+    }
+  },
+  "validation": {
+    "author_counts": {
+      "n": 300,
+      "valid": 227,
+      "minor": 58,
+      "major": 15,
+      "uncertain": 0,
+      "valid_pct": 75.66666666666667,
+      "minor_pct": 19.333333333333332,
+      "major_pct": 5.0,
+      "major_ci": {
+        "count": 15,
+        "n": 300,
+        "pct": 5.0,
+        "ci_low_pct": 3.0531367290852582,
+        "ci_high_pct": 8.084771970710952
+      },
+      "any_error": 73,
+      "any_error_pct": 24.333333333333332,
+      "any_error_ci": {
+        "count": 73,
+        "n": 300,
+        "pct": 24.333333333333332,
+        "ci_low_pct": 19.822077770189377,
+        "ci_high_pct": 29.493618303027723
+      }
+    },
+    "panel_counts": {
+      "n": 300,
+      "valid": 249,
+      "minor": 36,
+      "major": 15,
+      "uncertain": 0,
+      "valid_pct": 83.0,
+      "minor_pct": 12.0,
+      "major_pct": 5.0,
+      "major_ci": {
+        "count": 15,
+        "n": 300,
+        "pct": 5.0,
+        "ci_low_pct": 3.0531367290852582,
+        "ci_high_pct": 8.084771970710952
+      },
+      "any_error": 51,
+      "any_error_pct": 17.0,
+      "any_error_ci": {
+        "count": 51,
+        "n": 300,
+        "pct": 17.0,
+        "ci_low_pct": 13.172947235659208,
+        "ci_high_pct": 21.661519144191345
+      }
+    },
+    "by_band": {
+      "0.0-1.0": {
+        "author": {
+          "n": 100,
+          "valid": 85,
+          "minor": 14,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 85.0,
+          "minor_pct": 14.0,
+          "major_pct": 1.0,
+          "major_ci": {
+            "count": 1,
+            "n": 100,
+            "pct": 1.0,
+            "ci_low_pct": 0.17673865655472645,
+            "ci_high_pct": 5.4487524760934605
+          },
+          "any_error": 15,
+          "any_error_pct": 15.0,
+          "any_error_ci": {
+            "count": 15,
+            "n": 100,
+            "pct": 15.0,
+            "ci_low_pct": 9.305903191162297,
+            "ci_high_pct": 23.283733332157837
+          }
+        },
+        "panel": {
+          "n": 100,
+          "valid": 92,
+          "minor": 7,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 92.0,
+          "minor_pct": 7.0,
+          "major_pct": 1.0,
+          "major_ci": {
+            "count": 1,
+            "n": 100,
+            "pct": 1.0,
+            "ci_low_pct": 0.17673865655472645,
+            "ci_high_pct": 5.4487524760934605
+          },
+          "any_error": 8,
+          "any_error_pct": 8.0,
+          "any_error_ci": {
+            "count": 8,
+            "n": 100,
+            "pct": 8.0,
+            "ci_low_pct": 4.1092969485810915,
+            "ci_high_pct": 14.998266879403072
+          }
+        }
+      },
+      "1.0-1.5": {
+        "author": {
+          "n": 100,
+          "valid": 77,
+          "minor": 21,
+          "major": 2,
+          "uncertain": 0,
+          "valid_pct": 77.0,
+          "minor_pct": 21.0,
+          "major_pct": 2.0,
+          "major_ci": {
+            "count": 2,
+            "n": 100,
+            "pct": 2.0,
+            "ci_low_pct": 0.5501852234968179,
+            "ci_high_pct": 7.001316294199366
+          },
+          "any_error": 23,
+          "any_error_pct": 23.0,
+          "any_error_ci": {
+            "count": 23,
+            "n": 100,
+            "pct": 23.0,
+            "ci_low_pct": 15.843154746876406,
+            "ci_high_pct": 32.1545648568277
+          }
+        },
+        "panel": {
+          "n": 100,
+          "valid": 86,
+          "minor": 13,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 86.0,
+          "minor_pct": 13.0,
+          "major_pct": 1.0,
+          "major_ci": {
+            "count": 1,
+            "n": 100,
+            "pct": 1.0,
+            "ci_low_pct": 0.17673865655472645,
+            "ci_high_pct": 5.4487524760934605
+          },
+          "any_error": 14,
+          "any_error_pct": 14.0,
+          "any_error_ci": {
+            "count": 14,
+            "n": 100,
+            "pct": 14.0,
+            "ci_low_pct": 8.526265754464905,
+            "ci_high_pct": 22.137360383807238
+          }
+        }
+      },
+      "1.5-2.0": {
+        "author": {
+          "n": 50,
+          "valid": 37,
+          "minor": 12,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 74.0,
+          "minor_pct": 24.0,
+          "major_pct": 2.0,
+          "major_ci": {
+            "count": 1,
+            "n": 50,
+            "pct": 2.0,
+            "ci_low_pct": 0.35391680889764604,
+            "ci_high_pct": 10.495686471836953
+          },
+          "any_error": 13,
+          "any_error_pct": 26.0,
+          "any_error_ci": {
+            "count": 13,
+            "n": 50,
+            "pct": 26.0,
+            "ci_low_pct": 15.871379651367384,
+            "ci_high_pct": 39.55342198899992
+          }
+        },
+        "panel": {
+          "n": 50,
+          "valid": 40,
+          "minor": 9,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 80.0,
+          "minor_pct": 18.0,
+          "major_pct": 2.0,
+          "major_ci": {
+            "count": 1,
+            "n": 50,
+            "pct": 2.0,
+            "ci_low_pct": 0.35391680889764604,
+            "ci_high_pct": 10.495686471836953
+          },
+          "any_error": 10,
+          "any_error_pct": 20.0,
+          "any_error_ci": {
+            "count": 10,
+            "n": 50,
+            "pct": 20.0,
+            "ci_low_pct": 11.243629945973886,
+            "ci_high_pct": 33.03737210448524
+          }
+        }
+      },
+      ">2.0": {
+        "author": {
+          "n": 50,
+          "valid": 28,
+          "minor": 11,
+          "major": 11,
+          "uncertain": 0,
+          "valid_pct": 56.0,
+          "minor_pct": 22.0,
+          "major_pct": 22.0,
+          "major_ci": {
+            "count": 11,
+            "n": 50,
+            "pct": 22.0,
+            "ci_low_pct": 12.753786224302289,
+            "ci_high_pct": 35.24181568945956
+          },
+          "any_error": 22,
+          "any_error_pct": 44.0,
+          "any_error_ci": {
+            "count": 22,
+            "n": 50,
+            "pct": 44.0,
+            "ci_low_pct": 31.16198721023535,
+            "ci_high_pct": 57.69421319985648
+          }
+        },
+        "panel": {
+          "n": 50,
+          "valid": 31,
+          "minor": 7,
+          "major": 12,
+          "uncertain": 0,
+          "valid_pct": 62.0,
+          "minor_pct": 14.0,
+          "major_pct": 24.0,
+          "major_ci": {
+            "count": 12,
+            "n": 50,
+            "pct": 24.0,
+            "ci_low_pct": 14.297252401872207,
+            "ci_high_pct": 37.41294937519236
+          },
+          "any_error": 19,
+          "any_error_pct": 38.0,
+          "any_error_ci": {
+            "count": 19,
+            "n": 50,
+            "pct": 38.0,
+            "ci_low_pct": 25.862595842577218,
+            "ci_high_pct": 51.849804977606425
+          }
+        }
+      }
+    },
+    "by_model_band": {
+      "openai/gpt-5.5": {
+        "0.0-1.0": {
+          "n": 25,
+          "valid": 23,
+          "minor": 2,
+          "major": 0,
+          "uncertain": 0,
+          "valid_pct": 92.0,
+          "minor_pct": 8.0,
+          "major_pct": 0.0,
+          "major_ci": {
+            "count": 0,
+            "n": 25,
+            "pct": 0.0,
+            "ci_low_pct": 0.0,
+            "ci_high_pct": 13.319649395317873
+          },
+          "any_error": 2,
+          "any_error_pct": 8.0,
+          "any_error_ci": {
+            "count": 2,
+            "n": 25,
+            "pct": 8.0,
+            "ci_low_pct": 2.2219933691091933,
+            "ci_high_pct": 24.966512122957816
+          }
+        },
+        "1.0-1.5": {
+          "n": 25,
+          "valid": 19,
+          "minor": 6,
+          "major": 0,
+          "uncertain": 0,
+          "valid_pct": 76.0,
+          "minor_pct": 24.0,
+          "major_pct": 0.0,
+          "major_ci": {
+            "count": 0,
+            "n": 25,
+            "pct": 0.0,
+            "ci_low_pct": 0.0,
+            "ci_high_pct": 13.319649395317873
+          },
+          "any_error": 6,
+          "any_error_pct": 24.0,
+          "any_error_ci": {
+            "count": 6,
+            "n": 25,
+            "pct": 24.0,
+            "ci_low_pct": 11.496157730326725,
+            "ci_high_pct": 43.43005995523856
+          }
+        },
+        "1.5-2.0": {
+          "n": 13,
+          "valid": 12,
+          "minor": 1,
+          "major": 0,
+          "uncertain": 0,
+          "valid_pct": 92.3076923076923,
+          "minor_pct": 7.6923076923076925,
+          "major_pct": 0.0,
+          "major_ci": {
+            "count": 0,
+            "n": 13,
+            "pct": 0.0,
+            "ci_low_pct": 0.0,
+            "ci_high_pct": 22.810184305529166
+          },
+          "any_error": 1,
+          "any_error_pct": 7.6923076923076925,
+          "any_error_ci": {
+            "count": 1,
+            "n": 13,
+            "pct": 7.6923076923076925,
+            "ci_low_pct": 1.3710066379696295,
+            "ci_high_pct": 33.31453392824736
+          }
+        },
+        ">2.0": {
+          "n": 13,
+          "valid": 9,
+          "minor": 2,
+          "major": 2,
+          "uncertain": 0,
+          "valid_pct": 69.23076923076923,
+          "minor_pct": 15.384615384615385,
+          "major_pct": 15.384615384615385,
+          "major_ci": {
+            "count": 2,
+            "n": 13,
+            "pct": 15.384615384615385,
+            "ci_low_pct": 4.325726318273798,
+            "ci_high_pct": 42.23517050863101
+          },
+          "any_error": 4,
+          "any_error_pct": 30.76923076923077,
+          "any_error_ci": {
+            "count": 4,
+            "n": 13,
+            "pct": 30.76923076923077,
+            "ci_low_pct": 12.680497161618087,
+            "ci_high_pct": 57.63111218666236
+          }
+        }
+      },
+      "anthropic/claude-sonnet-4.6": {
+        "0.0-1.0": {
+          "n": 25,
+          "valid": 21,
+          "minor": 4,
+          "major": 0,
+          "uncertain": 0,
+          "valid_pct": 84.0,
+          "minor_pct": 16.0,
+          "major_pct": 0.0,
+          "major_ci": {
+            "count": 0,
+            "n": 25,
+            "pct": 0.0,
+            "ci_low_pct": 0.0,
+            "ci_high_pct": 13.319649395317873
+          },
+          "any_error": 4,
+          "any_error_pct": 16.0,
+          "any_error_ci": {
+            "count": 4,
+            "n": 25,
+            "pct": 16.0,
+            "ci_low_pct": 6.403347608577989,
+            "ci_high_pct": 34.65401398023816
+          }
+        },
+        "1.0-1.5": {
+          "n": 25,
+          "valid": 23,
+          "minor": 1,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 92.0,
+          "minor_pct": 4.0,
+          "major_pct": 4.0,
+          "major_ci": {
+            "count": 1,
+            "n": 25,
+            "pct": 4.0,
+            "ci_low_pct": 0.7096050386699165,
+            "ci_high_pct": 19.544472405022525
+          },
+          "any_error": 2,
+          "any_error_pct": 8.0,
+          "any_error_ci": {
+            "count": 2,
+            "n": 25,
+            "pct": 8.0,
+            "ci_low_pct": 2.2219933691091933,
+            "ci_high_pct": 24.966512122957816
+          }
+        },
+        "1.5-2.0": {
+          "n": 13,
+          "valid": 9,
+          "minor": 3,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 69.23076923076923,
+          "minor_pct": 23.076923076923077,
+          "major_pct": 7.6923076923076925,
+          "major_ci": {
+            "count": 1,
+            "n": 13,
+            "pct": 7.6923076923076925,
+            "ci_low_pct": 1.3710066379696295,
+            "ci_high_pct": 33.31453392824736
+          },
+          "any_error": 4,
+          "any_error_pct": 30.76923076923077,
+          "any_error_ci": {
+            "count": 4,
+            "n": 13,
+            "pct": 30.76923076923077,
+            "ci_low_pct": 12.680497161618087,
+            "ci_high_pct": 57.63111218666236
+          }
+        },
+        ">2.0": {
+          "n": 13,
+          "valid": 8,
+          "minor": 5,
+          "major": 0,
+          "uncertain": 0,
+          "valid_pct": 61.53846153846154,
+          "minor_pct": 38.46153846153846,
+          "major_pct": 0.0,
+          "major_ci": {
+            "count": 0,
+            "n": 13,
+            "pct": 0.0,
+            "ci_low_pct": 0.0,
+            "ci_high_pct": 22.810184305529166
+          },
+          "any_error": 5,
+          "any_error_pct": 38.46153846153846,
+          "any_error_ci": {
+            "count": 5,
+            "n": 13,
+            "pct": 38.46153846153846,
+            "ci_low_pct": 17.70944658123682,
+            "ci_high_pct": 64.47751902773146
+          }
+        }
+      },
+      "google/gemini-3.1-pro-preview": {
+        "0.0-1.0": {
+          "n": 25,
+          "valid": 21,
+          "minor": 3,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 84.0,
+          "minor_pct": 12.0,
+          "major_pct": 4.0,
+          "major_ci": {
+            "count": 1,
+            "n": 25,
+            "pct": 4.0,
+            "ci_low_pct": 0.7096050386699165,
+            "ci_high_pct": 19.544472405022525
+          },
+          "any_error": 4,
+          "any_error_pct": 16.0,
+          "any_error_ci": {
+            "count": 4,
+            "n": 25,
+            "pct": 16.0,
+            "ci_low_pct": 6.403347608577989,
+            "ci_high_pct": 34.65401398023816
+          }
+        },
+        "1.0-1.5": {
+          "n": 25,
+          "valid": 21,
+          "minor": 4,
+          "major": 0,
+          "uncertain": 0,
+          "valid_pct": 84.0,
+          "minor_pct": 16.0,
+          "major_pct": 0.0,
+          "major_ci": {
+            "count": 0,
+            "n": 25,
+            "pct": 0.0,
+            "ci_low_pct": 0.0,
+            "ci_high_pct": 13.319649395317873
+          },
+          "any_error": 4,
+          "any_error_pct": 16.0,
+          "any_error_ci": {
+            "count": 4,
+            "n": 25,
+            "pct": 16.0,
+            "ci_low_pct": 6.403347608577989,
+            "ci_high_pct": 34.65401398023816
+          }
+        },
+        "1.5-2.0": {
+          "n": 12,
+          "valid": 8,
+          "minor": 4,
+          "major": 0,
+          "uncertain": 0,
+          "valid_pct": 66.66666666666667,
+          "minor_pct": 33.333333333333336,
+          "major_pct": 0.0,
+          "major_ci": {
+            "count": 0,
+            "n": 12,
+            "pct": 0.0,
+            "ci_low_pct": 0.0,
+            "ci_high_pct": 24.25007574992425
+          },
+          "any_error": 4,
+          "any_error_pct": 33.333333333333336,
+          "any_error_ci": {
+            "count": 4,
+            "n": 12,
+            "pct": 33.333333333333336,
+            "ci_low_pct": 13.811783989736135,
+            "ci_high_pct": 60.9382412602386
+          }
+        },
+        ">2.0": {
+          "n": 12,
+          "valid": 7,
+          "minor": 4,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 58.333333333333336,
+          "minor_pct": 33.333333333333336,
+          "major_pct": 8.333333333333334,
+          "major_ci": {
+            "count": 1,
+            "n": 12,
+            "pct": 8.333333333333334,
+            "ci_low_pct": 1.4864709450773477,
+            "ci_high_pct": 35.38859217985952
+          },
+          "any_error": 5,
+          "any_error_pct": 41.666666666666664,
+          "any_error_ci": {
+            "count": 5,
+            "n": 12,
+            "pct": 41.666666666666664,
+            "ci_low_pct": 19.325746190524654,
+            "ci_high_pct": 68.04926643446272
+          }
+        }
+      },
+      "x-ai/grok-4.3": {
+        "0.0-1.0": {
+          "n": 25,
+          "valid": 20,
+          "minor": 5,
+          "major": 0,
+          "uncertain": 0,
+          "valid_pct": 80.0,
+          "minor_pct": 20.0,
+          "major_pct": 0.0,
+          "major_ci": {
+            "count": 0,
+            "n": 25,
+            "pct": 0.0,
+            "ci_low_pct": 0.0,
+            "ci_high_pct": 13.319649395317873
+          },
+          "any_error": 5,
+          "any_error_pct": 20.0,
+          "any_error_ci": {
+            "count": 5,
+            "n": 25,
+            "pct": 20.0,
+            "ci_low_pct": 8.860454100652488,
+            "ci_high_pct": 39.131335536538245
+          }
+        },
+        "1.0-1.5": {
+          "n": 25,
+          "valid": 14,
+          "minor": 10,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 56.0,
+          "minor_pct": 40.0,
+          "major_pct": 4.0,
+          "major_ci": {
+            "count": 1,
+            "n": 25,
+            "pct": 4.0,
+            "ci_low_pct": 0.7096050386699165,
+            "ci_high_pct": 19.544472405022525
+          },
+          "any_error": 11,
+          "any_error_pct": 44.0,
+          "any_error_ci": {
+            "count": 11,
+            "n": 25,
+            "pct": 44.0,
+            "ci_low_pct": 26.66537494700257,
+            "ci_high_pct": 62.93298298043557
+          }
+        },
+        "1.5-2.0": {
+          "n": 12,
+          "valid": 8,
+          "minor": 4,
+          "major": 0,
+          "uncertain": 0,
+          "valid_pct": 66.66666666666667,
+          "minor_pct": 33.333333333333336,
+          "major_pct": 0.0,
+          "major_ci": {
+            "count": 0,
+            "n": 12,
+            "pct": 0.0,
+            "ci_low_pct": 0.0,
+            "ci_high_pct": 24.25007574992425
+          },
+          "any_error": 4,
+          "any_error_pct": 33.333333333333336,
+          "any_error_ci": {
+            "count": 4,
+            "n": 12,
+            "pct": 33.333333333333336,
+            "ci_low_pct": 13.811783989736135,
+            "ci_high_pct": 60.9382412602386
+          }
+        },
+        ">2.0": {
+          "n": 12,
+          "valid": 4,
+          "minor": 0,
+          "major": 8,
+          "uncertain": 0,
+          "valid_pct": 33.333333333333336,
+          "minor_pct": 0.0,
+          "major_pct": 66.66666666666667,
+          "major_ci": {
+            "count": 8,
+            "n": 12,
+            "pct": 66.66666666666667,
+            "ci_low_pct": 39.06175873976139,
+            "ci_high_pct": 86.18821601026386
+          },
+          "any_error": 8,
+          "any_error_pct": 66.66666666666667,
+          "any_error_ci": {
+            "count": 8,
+            "n": 12,
+            "pct": 66.66666666666667,
+            "ci_low_pct": 39.06175873976139,
+            "ci_high_pct": 86.18821601026386
+          }
+        }
+      }
+    },
+    "confusion_matrix": {
+      "VALID_VARIATION": {
+        "VALID_VARIATION": 213,
+        "MINOR_ERROR": 14,
+        "MAJOR_ERROR": 0
+      },
+      "MINOR_ERROR": {
+        "VALID_VARIATION": 36,
+        "MINOR_ERROR": 17,
+        "MAJOR_ERROR": 5
+      },
+      "MAJOR_ERROR": {
+        "VALID_VARIATION": 0,
+        "MINOR_ERROR": 5,
+        "MAJOR_ERROR": 10
+      }
+    },
+    "below_threshold_major": {
+      "count": 3,
+      "n": 200,
+      "pct": 1.5,
+      "ci_low_pct": 0.5114145184492384,
+      "ci_high_pct": 4.316648055627889
+    },
+    "judge_metrics": {
+      "DeepSeek": {
+        "label_counts": {
+          "n": 300,
+          "valid": 225,
+          "minor": 57,
+          "major": 18,
+          "uncertain": 0,
+          "valid_pct": 75.0,
+          "minor_pct": 19.0,
+          "major_pct": 6.0,
+          "major_ci": {
+            "count": 18,
+            "n": 300,
+            "pct": 6.0,
+            "ci_low_pct": 3.8286055915477437,
+            "ci_high_pct": 9.284016248252996
+          },
+          "any_error": 75,
+          "any_error_pct": 25.0,
+          "any_error_ci": {
+            "count": 75,
+            "n": 300,
+            "pct": 25.0,
+            "ci_low_pct": 20.436911491211525,
+            "ci_high_pct": 30.195260008675255
+          }
+        },
+        "exact_agreement": 0.7766666666666666,
+        "major": {
+          "tp": 8,
+          "fp": 10,
+          "fn": 7,
+          "tn": 275,
+          "precision": 0.4444444444444444,
+          "recall": 0.5333333333333333,
+          "f1": 0.4848484848484848
+        },
+        "any_error": {
+          "tp": 47,
+          "fp": 28,
+          "fn": 26,
+          "tn": 199,
+          "precision": 0.6266666666666667,
+          "recall": 0.6438356164383562,
+          "f1": 0.6351351351351352
+        }
+      },
+      "Kimi": {
+        "label_counts": {
+          "n": 300,
+          "valid": 264,
+          "minor": 20,
+          "major": 16,
+          "uncertain": 0,
+          "valid_pct": 88.0,
+          "minor_pct": 6.666666666666667,
+          "major_pct": 5.333333333333333,
+          "major_ci": {
+            "count": 16,
+            "n": 300,
+            "pct": 5.333333333333333,
+            "ci_low_pct": 3.309162538404202,
+            "ci_high_pct": 8.486983874726851
+          },
+          "any_error": 36,
+          "any_error_pct": 12.0,
+          "any_error_ci": {
+            "count": 36,
+            "n": 300,
+            "pct": 12.0,
+            "ci_low_pct": 8.795033863213893,
+            "ci_high_pct": 16.165866816614017
+          }
+        },
+        "exact_agreement": 0.77,
+        "major": {
+          "tp": 9,
+          "fp": 7,
+          "fn": 6,
+          "tn": 278,
+          "precision": 0.5625,
+          "recall": 0.6,
+          "f1": 0.5806451612903225
+        },
+        "any_error": {
+          "tp": 24,
+          "fp": 12,
+          "fn": 49,
+          "tn": 215,
+          "precision": 0.6666666666666666,
+          "recall": 0.3287671232876712,
+          "f1": 0.44036697247706424
+        }
+      },
+      "Qwen": {
+        "label_counts": {
+          "n": 300,
+          "valid": 254,
+          "minor": 29,
+          "major": 17,
+          "uncertain": 0,
+          "valid_pct": 84.66666666666667,
+          "minor_pct": 9.666666666666666,
+          "major_pct": 5.666666666666667,
+          "major_ci": {
+            "count": 17,
+            "n": 300,
+            "pct": 5.666666666666667,
+            "ci_low_pct": 3.5677175913187766,
+            "ci_high_pct": 8.886666535147118
+          },
+          "any_error": 46,
+          "any_error_pct": 15.333333333333334,
+          "any_error_ci": {
+            "count": 46,
+            "n": 300,
+            "pct": 15.333333333333334,
+            "ci_low_pct": 11.696581414513025,
+            "ci_high_pct": 19.846696398663312
+          }
+        },
+        "exact_agreement": 0.8266666666666667,
+        "major": {
+          "tp": 11,
+          "fp": 6,
+          "fn": 4,
+          "tn": 279,
+          "precision": 0.6470588235294118,
+          "recall": 0.7333333333333333,
+          "f1": 0.6875
+        },
+        "any_error": {
+          "tp": 38,
+          "fp": 8,
+          "fn": 35,
+          "tn": 219,
+          "precision": 0.8260869565217391,
+          "recall": 0.5205479452054794,
+          "f1": 0.6386554621848739
+        }
+      }
+    },
+    "panel_metrics": {
+      "exact_agreement": 0.8,
+      "major": {
+        "tp": 10,
+        "fp": 5,
+        "fn": 5,
+        "tn": 280,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666
+      },
+      "any_error": {
+        "tp": 37,
+        "fp": 14,
+        "fn": 36,
+        "tn": 213,
+        "precision": 0.7254901960784313,
+        "recall": 0.5068493150684932,
+        "f1": 0.5967741935483871
+      }
+    },
+    "panel_kappa": {
+      "three_class": 0.42241047362341183,
+      "any_error_binary": 0.49586610203670106,
+      "major_binary": 0.6491228070175442
+    },
+    "pairwise_agreement": {
+      "DeepSeek/Kimi": 0.8133333333333334,
+      "DeepSeek/Qwen": 0.8533333333333334,
+      "Kimi/Qwen": 0.8633333333333333
+    },
+    "pairwise_kappa": {
+      "DeepSeek/Kimi": 0.42410530645824757,
+      "DeepSeek/Qwen": 0.572691075070409,
+      "Kimi/Qwen": 0.44323737099402494
+    }
+  },
+  "result_set": {
+    "metadata": {
+      "created_at": "2026-05-09T05:09:03.551383",
+      "purpose": "Blinded >1.5 normalized-drift adjudication set for Classical Translation Error Survey",
+      "threshold": 1.5,
+      "unit": "(translator model, Pali passage, reference translations, candidate model translation)",
+      "item_count": 1203,
+      "translator_models": [
+        "openai/gpt-5.5",
+        "anthropic/claude-sonnet-4.6",
+        "google/gemini-3.1-pro-preview",
+        "x-ai/grok-4.3"
+      ],
+      "judge_models": [
+        "deepseek/deepseek-v4-pro",
+        "moonshotai/kimi-k2.6",
+        "qwen/qwen3.6-max-preview"
+      ],
+      "by_model": {
+        "openai/gpt-5.5": 224,
+        "anthropic/claude-sonnet-4.6": 302,
+        "google/gemini-3.1-pro-preview": 257,
+        "x-ai/grok-4.3": 420
+      },
+      "by_drift_band": {
+        "1.5-2.0": 726,
+        "2.0-3.0": 353,
+        ">3.0": 124
+      },
+      "visible_fields": [
+        "item_id",
+        "passage_id",
+        "metric_metadata",
+        "pali",
+        "references",
+        "candidate_translation",
+        "judge_adjudication"
+      ],
+      "hidden_fields": [
+        "model",
+        "stem"
+      ],
+      "labeling_instructions": {
+        "task": "Classify whether the candidate translation is a valid variation, a minor error, a major translation error, a reference/alignment problem, or requires wider context.",
+        "blinding": "The candidate model identity is intentionally hidden. Do not try to infer the model; judge only the Pali source, references, candidate translation, and metric metadata.",
+        "allowed_labels": {
+          "VALID_VARIATION": "Defensible translation; differences mainly reflect style, register, terminology, syntax, compression, expansion, or interpretive variation.",
+          "MINOR_ERROR": "A real, correction-worthy translation problem that does not substantially change the passage's main meaning. The core agents, actions, negation, doctrinal point, logical relation, and practical implication remain recoverable.",
+          "MAJOR_ERROR": "A translation problem that materially changes, obscures, or loses the passage's meaning. A reader relying only on the candidate translation would be materially misled.",
+          "REFERENCE_OR_ALIGNMENT_PROBLEM": "The references or passage alignment appear to be the main source of the discrepancy.",
+          "UNSURE_CONTEXT_NEEDED": "The item cannot be fairly adjudicated without wider sutta context."
+        },
+        "allowed_error_categories": [
+          "OMISSION_OR_TRUNCATION",
+          "ADDITION_OR_HALLUCINATION",
+          "NEGATION_OR_POLARITY_ERROR",
+          "AGENT_OR_ROLE_ERROR",
+          "DOCTRINAL_TERM_ERROR",
+          "LIST_OR_NUMBER_ERROR",
+          "UNRESOLVED_SOURCE_ELLIPSIS",
+          "WRONG_RELATION_OR_LOGIC",
+          "OVERLY_FREE_PARAPHRASE",
+          "GRAMMAR_OR_FLUENCY_PROBLEM",
+          "REFERENCE_OR_ALIGNMENT_PROBLEM",
+          "OTHER",
+          "NONE"
+        ],
+        "allowed_severity_values": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ],
+        "allowed_confidence_values": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "minor_vs_major_error_rule": [
+          "If the candidate would let a reader understand the main point, but a careful translator would still correct a local mistake, use MINOR_ERROR.",
+          "If the candidate would cause a reader to misunderstand who did what, whether something was affirmed or denied, what was included in a list or number, what relation holds between clauses, or what doctrinal point is being made, use MAJOR_ERROR.",
+          "When in doubt between MINOR_ERROR and MAJOR_ERROR, prefer MINOR_ERROR unless the expected misunderstanding is material."
+        ],
+        "ellipsis_policy": [
+          "If the source contains …pe… and the candidate leaves it unresolved but the English remains readable and the main meaning is recoverable, use error_category UNRESOLVED_SOURCE_ELLIPSIS and usually MINOR_ERROR.",
+          "If unresolved ellipsis leaves a dangling fragment, omits the main predicate, or makes the intended meaning unrecoverable, use MAJOR_ERROR with error_category UNRESOLVED_SOURCE_ELLIPSIS.",
+          "Do not penalize a candidate merely for being more concise than the references if the source itself is abbreviated and the meaning remains recoverable."
+        ],
+        "field_requirements": {
+          "label": "Required for every item.",
+          "error_category": "Required for MINOR_ERROR and MAJOR_ERROR; use NONE otherwise.",
+          "severity": "Required for every item. Use none for VALID_VARIATION unless there is a reason not to.",
+          "confidence": "Recommended for every item.",
+          "notes": "Optional. Use when helpful, especially for errors, uncertainty, or possible reference/alignment problems."
+        }
+      }
+    },
+    "by_band": {
+      "1.5-2.0": {
+        "n": 726,
+        "valid": 580,
+        "minor": 89,
+        "major": 57,
+        "uncertain": 0,
+        "valid_pct": 79.88980716253444,
+        "minor_pct": 12.258953168044076,
+        "major_pct": 7.851239669421488,
+        "major_ci": {
+          "count": 57,
+          "n": 726,
+          "pct": 7.851239669421488,
+          "ci_low_pct": 6.109081738779035,
+          "ci_high_pct": 10.037106694437162
+        },
+        "any_error": 146,
+        "any_error_pct": 20.110192837465565,
+        "any_error_ci": {
+          "count": 146,
+          "n": 726,
+          "pct": 20.110192837465565,
+          "ci_low_pct": 17.355260499385743,
+          "ci_high_pct": 23.179781624823125
+        }
+      },
+      "2.0-3.0": {
+        "n": 353,
+        "valid": 242,
+        "minor": 63,
+        "major": 48,
+        "uncertain": 0,
+        "valid_pct": 68.55524079320114,
+        "minor_pct": 17.847025495750707,
+        "major_pct": 13.597733711048159,
+        "major_ci": {
+          "count": 48,
+          "n": 353,
+          "pct": 13.597733711048159,
+          "ci_low_pct": 10.411668833892536,
+          "ci_high_pct": 17.567580222271324
+        },
+        "any_error": 111,
+        "any_error_pct": 31.444759206798867,
+        "any_error_ci": {
+          "count": 111,
+          "n": 353,
+          "pct": 31.444759206798867,
+          "ci_low_pct": 26.82297599366822,
+          "ci_high_pct": 36.466057571925035
+        }
+      },
+      ">3.0": {
+        "n": 124,
+        "valid": 43,
+        "minor": 17,
+        "major": 64,
+        "uncertain": 0,
+        "valid_pct": 34.67741935483871,
+        "minor_pct": 13.709677419354838,
+        "major_pct": 51.61290322580645,
+        "major_ci": {
+          "count": 64,
+          "n": 124,
+          "pct": 51.61290322580645,
+          "ci_low_pct": 42.901388469822294,
+          "ci_high_pct": 60.2274835092518
+        },
+        "any_error": 81,
+        "any_error_pct": 65.3225806451613,
+        "any_error_ci": {
+          "count": 81,
+          "n": 124,
+          "pct": 65.3225806451613,
+          "ci_low_pct": 56.59890341563776,
+          "ci_high_pct": 73.12538038556622
+        }
+      }
+    },
+    "by_model": {
+      "openai/gpt-5.5": {
+        "n": 224,
+        "valid": 197,
+        "minor": 18,
+        "major": 9,
+        "uncertain": 0,
+        "valid_pct": 87.94642857142857,
+        "minor_pct": 8.035714285714286,
+        "major_pct": 4.017857142857143,
+        "major_ci": {
+          "count": 9,
+          "n": 224,
+          "pct": 4.017857142857143,
+          "ci_low_pct": 2.1279450007190843,
+          "ci_high_pct": 7.458364084189029
+        },
+        "any_error": 27,
+        "any_error_pct": 12.053571428571429,
+        "any_error_ci": {
+          "count": 27,
+          "n": 224,
+          "pct": 12.053571428571429,
+          "ci_low_pct": 8.417517737259725,
+          "ci_high_pct": 16.96924218717901
+        }
+      },
+      "anthropic/claude-sonnet-4.6": {
+        "n": 302,
+        "valid": 234,
+        "minor": 42,
+        "major": 26,
+        "uncertain": 0,
+        "valid_pct": 77.48344370860927,
+        "minor_pct": 13.907284768211921,
+        "major_pct": 8.609271523178808,
+        "major_ci": {
+          "count": 26,
+          "n": 302,
+          "pct": 8.609271523178808,
+          "ci_low_pct": 5.94276331709459,
+          "ci_high_pct": 12.31557694793149
+        },
+        "any_error": 68,
+        "any_error_pct": 22.516556291390728,
+        "any_error_ci": {
+          "count": 68,
+          "n": 302,
+          "pct": 22.516556291390728,
+          "ci_low_pct": 18.167792548033617,
+          "ci_high_pct": 27.555745387943702
+        }
+      },
+      "google/gemini-3.1-pro-preview": {
+        "n": 257,
+        "valid": 203,
+        "minor": 36,
+        "major": 18,
+        "uncertain": 0,
+        "valid_pct": 78.98832684824903,
+        "minor_pct": 14.007782101167315,
+        "major_pct": 7.003891050583658,
+        "major_ci": {
+          "count": 18,
+          "n": 257,
+          "pct": 7.003891050583658,
+          "ci_low_pct": 4.475851189667563,
+          "ci_high_pct": 10.798399543344347
+        },
+        "any_error": 54,
+        "any_error_pct": 21.011673151750973,
+        "any_error_ci": {
+          "count": 54,
+          "n": 257,
+          "pct": 21.011673151750973,
+          "ci_low_pct": 16.476194741175647,
+          "ci_high_pct": 26.40101502904505
+        }
+      },
+      "x-ai/grok-4.3": {
+        "n": 420,
+        "valid": 231,
+        "minor": 73,
+        "major": 116,
+        "uncertain": 0,
+        "valid_pct": 55.0,
+        "minor_pct": 17.38095238095238,
+        "major_pct": 27.61904761904762,
+        "major_ci": {
+          "count": 116,
+          "n": 420,
+          "pct": 27.61904761904762,
+          "ci_low_pct": 23.56039460000049,
+          "ci_high_pct": 32.08341195414616
+        },
+        "any_error": 189,
+        "any_error_pct": 45.0,
+        "any_error_ci": {
+          "count": 189,
+          "n": 420,
+          "pct": 45.0,
+          "ci_low_pct": 40.30877278468008,
+          "ci_high_pct": 49.78186484975694
+        }
+      }
+    },
+    "by_model_with_ci": {
+      "openai/gpt-5.5": {
+        "n": 224,
+        "valid": 197,
+        "minor": 18,
+        "major": 9,
+        "uncertain": 0,
+        "valid_pct": 87.94642857142857,
+        "minor_pct": 8.035714285714286,
+        "major_pct": 4.017857142857143,
+        "major_ci": {
+          "count": 9,
+          "n": 224,
+          "pct": 4.017857142857143,
+          "ci_low_pct": 2.1279450007190843,
+          "ci_high_pct": 7.458364084189029
+        },
+        "any_error": 27,
+        "any_error_pct": 12.053571428571429,
+        "any_error_ci": {
+          "count": 27,
+          "n": 224,
+          "pct": 12.053571428571429,
+          "ci_low_pct": 8.417517737259725,
+          "ci_high_pct": 16.96924218717901
+        }
+      },
+      "anthropic/claude-sonnet-4.6": {
+        "n": 302,
+        "valid": 234,
+        "minor": 42,
+        "major": 26,
+        "uncertain": 0,
+        "valid_pct": 77.48344370860927,
+        "minor_pct": 13.907284768211921,
+        "major_pct": 8.609271523178808,
+        "major_ci": {
+          "count": 26,
+          "n": 302,
+          "pct": 8.609271523178808,
+          "ci_low_pct": 5.94276331709459,
+          "ci_high_pct": 12.31557694793149
+        },
+        "any_error": 68,
+        "any_error_pct": 22.516556291390728,
+        "any_error_ci": {
+          "count": 68,
+          "n": 302,
+          "pct": 22.516556291390728,
+          "ci_low_pct": 18.167792548033617,
+          "ci_high_pct": 27.555745387943702
+        }
+      },
+      "google/gemini-3.1-pro-preview": {
+        "n": 257,
+        "valid": 203,
+        "minor": 36,
+        "major": 18,
+        "uncertain": 0,
+        "valid_pct": 78.98832684824903,
+        "minor_pct": 14.007782101167315,
+        "major_pct": 7.003891050583658,
+        "major_ci": {
+          "count": 18,
+          "n": 257,
+          "pct": 7.003891050583658,
+          "ci_low_pct": 4.475851189667563,
+          "ci_high_pct": 10.798399543344347
+        },
+        "any_error": 54,
+        "any_error_pct": 21.011673151750973,
+        "any_error_ci": {
+          "count": 54,
+          "n": 257,
+          "pct": 21.011673151750973,
+          "ci_low_pct": 16.476194741175647,
+          "ci_high_pct": 26.40101502904505
+        }
+      },
+      "x-ai/grok-4.3": {
+        "n": 420,
+        "valid": 231,
+        "minor": 73,
+        "major": 116,
+        "uncertain": 0,
+        "valid_pct": 55.0,
+        "minor_pct": 17.38095238095238,
+        "major_pct": 27.61904761904762,
+        "major_ci": {
+          "count": 116,
+          "n": 420,
+          "pct": 27.61904761904762,
+          "ci_low_pct": 23.56039460000049,
+          "ci_high_pct": 32.08341195414616
+        },
+        "any_error": 189,
+        "any_error_pct": 45.0,
+        "any_error_ci": {
+          "count": 189,
+          "n": 420,
+          "pct": 45.0,
+          "ci_low_pct": 40.30877278468008,
+          "ci_high_pct": 49.78186484975694
+        }
+      }
+    },
+    "by_model_band": {
+      "openai/gpt-5.5": {
+        "1.5-2.0": {
+          "n": 140,
+          "valid": 130,
+          "minor": 7,
+          "major": 3,
+          "uncertain": 0,
+          "valid_pct": 92.85714285714286,
+          "minor_pct": 5.0,
+          "major_pct": 2.142857142857143,
+          "major_ci": {
+            "count": 3,
+            "n": 140,
+            "pct": 2.142857142857143,
+            "ci_low_pct": 0.7313870780766553,
+            "ci_high_pct": 6.110583534041121
+          },
+          "any_error": 10,
+          "any_error_pct": 7.142857142857143,
+          "any_error_ci": {
+            "count": 10,
+            "n": 140,
+            "pct": 7.142857142857143,
+            "ci_low_pct": 3.925796000206603,
+            "ci_high_pct": 12.649103055421254
+          }
+        },
+        "2.0-3.0": {
+          "n": 64,
+          "valid": 54,
+          "minor": 4,
+          "major": 6,
+          "uncertain": 0,
+          "valid_pct": 84.375,
+          "minor_pct": 6.25,
+          "major_pct": 9.375,
+          "major_ci": {
+            "count": 6,
+            "n": 64,
+            "pct": 9.375,
+            "ci_low_pct": 4.3677657831287835,
+            "ci_high_pct": 18.98309858327767
+          },
+          "any_error": 10,
+          "any_error_pct": 15.625,
+          "any_error_ci": {
+            "count": 10,
+            "n": 64,
+            "pct": 15.625,
+            "ci_low_pct": 8.714748876961673,
+            "ci_high_pct": 26.428290202305327
+          }
+        },
+        ">3.0": {
+          "n": 20,
+          "valid": 13,
+          "minor": 7,
+          "major": 0,
+          "uncertain": 0,
+          "valid_pct": 65.0,
+          "minor_pct": 35.0,
+          "major_pct": 0.0,
+          "major_ci": {
+            "count": 0,
+            "n": 20,
+            "pct": 0.0,
+            "ci_low_pct": 0.0,
+            "ci_high_pct": 16.11301254949332
+          },
+          "any_error": 7,
+          "any_error_pct": 35.0,
+          "any_error_ci": {
+            "count": 7,
+            "n": 20,
+            "pct": 35.0,
+            "ci_low_pct": 18.118954786794465,
+            "ci_high_pct": 56.714948978053535
+          }
+        }
+      },
+      "anthropic/claude-sonnet-4.6": {
+        "1.5-2.0": {
+          "n": 190,
+          "valid": 158,
+          "minor": 18,
+          "major": 14,
+          "uncertain": 0,
+          "valid_pct": 83.15789473684211,
+          "minor_pct": 9.473684210526315,
+          "major_pct": 7.368421052631579,
+          "major_ci": {
+            "count": 14,
+            "n": 190,
+            "pct": 7.368421052631579,
+            "ci_low_pct": 4.439613676766337,
+            "ci_high_pct": 11.986994440376732
+          },
+          "any_error": 32,
+          "any_error_pct": 16.842105263157894,
+          "any_error_ci": {
+            "count": 32,
+            "n": 190,
+            "pct": 16.842105263157894,
+            "ci_low_pct": 12.189967069977396,
+            "ci_high_pct": 22.808505910022767
+          }
+        },
+        "2.0-3.0": {
+          "n": 94,
+          "valid": 62,
+          "minor": 22,
+          "major": 10,
+          "uncertain": 0,
+          "valid_pct": 65.95744680851064,
+          "minor_pct": 23.404255319148938,
+          "major_pct": 10.638297872340425,
+          "major_ci": {
+            "count": 10,
+            "n": 94,
+            "pct": 10.638297872340425,
+            "ci_low_pct": 5.881825646839623,
+            "ci_high_pct": 18.485723534694614
+          },
+          "any_error": 32,
+          "any_error_pct": 34.04255319148936,
+          "any_error_ci": {
+            "count": 32,
+            "n": 94,
+            "pct": 34.04255319148936,
+            "ci_low_pct": 25.258828830057922,
+            "ci_high_pct": 44.07936678407758
+          }
+        },
+        ">3.0": {
+          "n": 18,
+          "valid": 14,
+          "minor": 2,
+          "major": 2,
+          "uncertain": 0,
+          "valid_pct": 77.77777777777777,
+          "minor_pct": 11.11111111111111,
+          "major_pct": 11.11111111111111,
+          "major_ci": {
+            "count": 2,
+            "n": 18,
+            "pct": 11.11111111111111,
+            "ci_low_pct": 3.101886845358279,
+            "ci_high_pct": 32.80024486660421
+          },
+          "any_error": 4,
+          "any_error_pct": 22.22222222222222,
+          "any_error_ci": {
+            "count": 4,
+            "n": 18,
+            "pct": 22.22222222222222,
+            "ci_low_pct": 9.000781913382,
+            "ci_high_pct": 45.21502645230549
+          }
+        }
+      },
+      "google/gemini-3.1-pro-preview": {
+        "1.5-2.0": {
+          "n": 177,
+          "valid": 142,
+          "minor": 23,
+          "major": 12,
+          "uncertain": 0,
+          "valid_pct": 80.22598870056497,
+          "minor_pct": 12.994350282485875,
+          "major_pct": 6.779661016949152,
+          "major_ci": {
+            "count": 12,
+            "n": 177,
+            "pct": 6.779661016949152,
+            "ci_low_pct": 3.9204174692770155,
+            "ci_high_pct": 11.475155230809689
+          },
+          "any_error": 35,
+          "any_error_pct": 19.774011299435028,
+          "any_error_ci": {
+            "count": 35,
+            "n": 177,
+            "pct": 19.774011299435028,
+            "ci_low_pct": 14.575568827498554,
+            "ci_high_pct": 26.256629073869277
+          }
+        },
+        "2.0-3.0": {
+          "n": 76,
+          "valid": 59,
+          "minor": 12,
+          "major": 5,
+          "uncertain": 0,
+          "valid_pct": 77.63157894736842,
+          "minor_pct": 15.789473684210526,
+          "major_pct": 6.578947368421052,
+          "major_ci": {
+            "count": 5,
+            "n": 76,
+            "pct": 6.578947368421052,
+            "ci_low_pct": 2.842611306337576,
+            "ci_high_pct": 14.49371461899458
+          },
+          "any_error": 17,
+          "any_error_pct": 22.36842105263158,
+          "any_error_ci": {
+            "count": 17,
+            "n": 76,
+            "pct": 22.36842105263158,
+            "ci_low_pct": 14.46106442066905,
+            "ci_high_pct": 32.93477934999686
+          }
+        },
+        ">3.0": {
+          "n": 4,
+          "valid": 2,
+          "minor": 1,
+          "major": 1,
+          "uncertain": 0,
+          "valid_pct": 50.0,
+          "minor_pct": 25.0,
+          "major_pct": 25.0,
+          "major_ci": {
+            "count": 1,
+            "n": 4,
+            "pct": 25.0,
+            "ci_low_pct": 4.558606264463622,
+            "ci_high_pct": 69.93639475573634
+          },
+          "any_error": 2,
+          "any_error_pct": 50.0,
+          "any_error_ci": {
+            "count": 2,
+            "n": 4,
+            "pct": 50.0,
+            "ci_low_pct": 15.003570882017147,
+            "ci_high_pct": 84.99642911798286
+          }
+        }
+      },
+      "x-ai/grok-4.3": {
+        "1.5-2.0": {
+          "n": 219,
+          "valid": 150,
+          "minor": 41,
+          "major": 28,
+          "uncertain": 0,
+          "valid_pct": 68.4931506849315,
+          "minor_pct": 18.72146118721461,
+          "major_pct": 12.785388127853881,
+          "major_ci": {
+            "count": 28,
+            "n": 219,
+            "pct": 12.785388127853881,
+            "ci_low_pct": 8.995854148324895,
+            "ci_high_pct": 17.858018737168656
+          },
+          "any_error": 69,
+          "any_error_pct": 31.506849315068493,
+          "any_error_ci": {
+            "count": 69,
+            "n": 219,
+            "pct": 31.506849315068493,
+            "ci_low_pct": 25.71797319223415,
+            "ci_high_pct": 37.93333787356326
+          }
+        },
+        "2.0-3.0": {
+          "n": 119,
+          "valid": 67,
+          "minor": 25,
+          "major": 27,
+          "uncertain": 0,
+          "valid_pct": 56.30252100840336,
+          "minor_pct": 21.008403361344538,
+          "major_pct": 22.689075630252102,
+          "major_ci": {
+            "count": 27,
+            "n": 119,
+            "pct": 22.689075630252102,
+            "ci_low_pct": 16.087596514594534,
+            "ci_high_pct": 30.998732546570416
+          },
+          "any_error": 52,
+          "any_error_pct": 43.69747899159664,
+          "any_error_ci": {
+            "count": 52,
+            "n": 119,
+            "pct": 43.69747899159664,
+            "ci_low_pct": 35.120830331317215,
+            "ci_high_pct": 52.66832252895162
+          }
+        },
+        ">3.0": {
+          "n": 82,
+          "valid": 14,
+          "minor": 7,
+          "major": 61,
+          "uncertain": 0,
+          "valid_pct": 17.073170731707318,
+          "minor_pct": 8.536585365853659,
+          "major_pct": 74.39024390243902,
+          "major_ci": {
+            "count": 61,
+            "n": 82,
+            "pct": 74.39024390243902,
+            "ci_low_pct": 64.00090293352574,
+            "ci_high_pct": 82.59655098159233
+          },
+          "any_error": 68,
+          "any_error_pct": 82.92682926829268,
+          "any_error_ci": {
+            "count": 68,
+            "n": 82,
+            "pct": 82.92682926829268,
+            "ci_low_pct": 73.35806237937915,
+            "ci_high_pct": 89.54850040603026
+          }
+        }
+      }
+    },
+    "pairwise_agreement": {
+      "DeepSeek/Kimi": 0.7564422277639236,
+      "DeepSeek/Qwen": 0.7472984206151289,
+      "Kimi/Qwen": 0.8146300914380715
+    },
+    "split_panels": {
+      "all_three_unique": 30,
+      "patterns": {
+        "MAJOR_ERROR / MINOR_ERROR / VALID_VARIATION": 30
+      }
+    },
+    "category_counts": {
+      "minor": {
+        "LIST_OR_NUMBER_ERROR": 5,
+        "UNRESOLVED_SOURCE_ELLIPSIS": 60,
+        "WRONG_RELATION_OR_LOGIC": 3,
+        "DOCTRINAL_TERM_ERROR": 50,
+        "ADDITION_OR_HALLUCINATION": 17,
+        "GRAMMAR_OR_FLUENCY_PROBLEM": 7,
+        "NEGATION_OR_POLARITY_ERROR": 2,
+        "OTHER": 4,
+        "OMISSION_OR_TRUNCATION": 10,
+        "AGENT_OR_ROLE_ERROR": 9,
+        "OVERLY_FREE_PARAPHRASE": 2
+      },
+      "major": {
+        "LIST_OR_NUMBER_ERROR": 5,
+        "DOCTRINAL_TERM_ERROR": 35,
+        "NEGATION_OR_POLARITY_ERROR": 18,
+        "AGENT_OR_ROLE_ERROR": 22,
+        "ADDITION_OR_HALLUCINATION": 20,
+        "WRONG_RELATION_OR_LOGIC": 4,
+        "UNRESOLVED_SOURCE_ELLIPSIS": 11,
+        "GRAMMAR_OR_FLUENCY_PROBLEM": 1,
+        "OMISSION_OR_TRUNCATION": 52,
+        "OTHER": 1
+      },
+      "any_error": {
+        "LIST_OR_NUMBER_ERROR": 10,
+        "UNRESOLVED_SOURCE_ELLIPSIS": 71,
+        "WRONG_RELATION_OR_LOGIC": 7,
+        "DOCTRINAL_TERM_ERROR": 85,
+        "NEGATION_OR_POLARITY_ERROR": 20,
+        "ADDITION_OR_HALLUCINATION": 37,
+        "GRAMMAR_OR_FLUENCY_PROBLEM": 8,
+        "AGENT_OR_ROLE_ERROR": 31,
+        "OTHER": 5,
+        "OMISSION_OR_TRUNCATION": 62,
+        "OVERLY_FREE_PARAPHRASE": 2
+      }
+    },
+    "category_by_model": {
+      "openai/gpt-5.5": {
+        "minor": {
+          "LIST_OR_NUMBER_ERROR": 1,
+          "UNRESOLVED_SOURCE_ELLIPSIS": 10,
+          "WRONG_RELATION_OR_LOGIC": 1,
+          "DOCTRINAL_TERM_ERROR": 4,
+          "ADDITION_OR_HALLUCINATION": 1,
+          "GRAMMAR_OR_FLUENCY_PROBLEM": 1
+        },
+        "major": {
+          "LIST_OR_NUMBER_ERROR": 2,
+          "DOCTRINAL_TERM_ERROR": 3,
+          "NEGATION_OR_POLARITY_ERROR": 1,
+          "AGENT_OR_ROLE_ERROR": 2,
+          "ADDITION_OR_HALLUCINATION": 1
+        },
+        "any_error": {
+          "LIST_OR_NUMBER_ERROR": 3,
+          "UNRESOLVED_SOURCE_ELLIPSIS": 10,
+          "WRONG_RELATION_OR_LOGIC": 1,
+          "DOCTRINAL_TERM_ERROR": 7,
+          "NEGATION_OR_POLARITY_ERROR": 1,
+          "ADDITION_OR_HALLUCINATION": 2,
+          "GRAMMAR_OR_FLUENCY_PROBLEM": 1,
+          "AGENT_OR_ROLE_ERROR": 2
+        }
+      },
+      "anthropic/claude-sonnet-4.6": {
+        "minor": {
+          "NEGATION_OR_POLARITY_ERROR": 1,
+          "DOCTRINAL_TERM_ERROR": 19,
+          "UNRESOLVED_SOURCE_ELLIPSIS": 12,
+          "OTHER": 2,
+          "OMISSION_OR_TRUNCATION": 2,
+          "ADDITION_OR_HALLUCINATION": 2,
+          "GRAMMAR_OR_FLUENCY_PROBLEM": 1,
+          "AGENT_OR_ROLE_ERROR": 3
+        },
+        "major": {
+          "DOCTRINAL_TERM_ERROR": 10,
+          "WRONG_RELATION_OR_LOGIC": 2,
+          "NEGATION_OR_POLARITY_ERROR": 1,
+          "LIST_OR_NUMBER_ERROR": 1,
+          "UNRESOLVED_SOURCE_ELLIPSIS": 1,
+          "ADDITION_OR_HALLUCINATION": 4,
+          "GRAMMAR_OR_FLUENCY_PROBLEM": 1,
+          "OMISSION_OR_TRUNCATION": 1,
+          "OTHER": 1,
+          "AGENT_OR_ROLE_ERROR": 4
+        },
+        "any_error": {
+          "DOCTRINAL_TERM_ERROR": 29,
+          "NEGATION_OR_POLARITY_ERROR": 2,
+          "WRONG_RELATION_OR_LOGIC": 2,
+          "LIST_OR_NUMBER_ERROR": 1,
+          "UNRESOLVED_SOURCE_ELLIPSIS": 13,
+          "ADDITION_OR_HALLUCINATION": 6,
+          "OTHER": 3,
+          "OMISSION_OR_TRUNCATION": 3,
+          "GRAMMAR_OR_FLUENCY_PROBLEM": 2,
+          "AGENT_OR_ROLE_ERROR": 7
+        }
+      },
+      "google/gemini-3.1-pro-preview": {
+        "minor": {
+          "DOCTRINAL_TERM_ERROR": 12,
+          "ADDITION_OR_HALLUCINATION": 5,
+          "OMISSION_OR_TRUNCATION": 5,
+          "UNRESOLVED_SOURCE_ELLIPSIS": 9,
+          "GRAMMAR_OR_FLUENCY_PROBLEM": 1,
+          "OVERLY_FREE_PARAPHRASE": 1,
+          "NEGATION_OR_POLARITY_ERROR": 1,
+          "LIST_OR_NUMBER_ERROR": 1,
+          "AGENT_OR_ROLE_ERROR": 1
+        },
+        "major": {
+          "OMISSION_OR_TRUNCATION": 3,
+          "NEGATION_OR_POLARITY_ERROR": 3,
+          "AGENT_OR_ROLE_ERROR": 6,
+          "LIST_OR_NUMBER_ERROR": 1,
+          "DOCTRINAL_TERM_ERROR": 3,
+          "ADDITION_OR_HALLUCINATION": 2
+        },
+        "any_error": {
+          "OMISSION_OR_TRUNCATION": 8,
+          "DOCTRINAL_TERM_ERROR": 15,
+          "NEGATION_OR_POLARITY_ERROR": 4,
+          "ADDITION_OR_HALLUCINATION": 7,
+          "AGENT_OR_ROLE_ERROR": 7,
+          "UNRESOLVED_SOURCE_ELLIPSIS": 9,
+          "LIST_OR_NUMBER_ERROR": 2,
+          "GRAMMAR_OR_FLUENCY_PROBLEM": 1,
+          "OVERLY_FREE_PARAPHRASE": 1
+        }
+      },
+      "x-ai/grok-4.3": {
+        "minor": {
+          "LIST_OR_NUMBER_ERROR": 3,
+          "ADDITION_OR_HALLUCINATION": 9,
+          "DOCTRINAL_TERM_ERROR": 15,
+          "UNRESOLVED_SOURCE_ELLIPSIS": 29,
+          "OMISSION_OR_TRUNCATION": 3,
+          "AGENT_OR_ROLE_ERROR": 5,
+          "GRAMMAR_OR_FLUENCY_PROBLEM": 4,
+          "OTHER": 2,
+          "OVERLY_FREE_PARAPHRASE": 1,
+          "WRONG_RELATION_OR_LOGIC": 2
+        },
+        "major": {
+          "DOCTRINAL_TERM_ERROR": 19,
+          "OMISSION_OR_TRUNCATION": 48,
+          "AGENT_OR_ROLE_ERROR": 10,
+          "NEGATION_OR_POLARITY_ERROR": 13,
+          "ADDITION_OR_HALLUCINATION": 13,
+          "UNRESOLVED_SOURCE_ELLIPSIS": 10,
+          "LIST_OR_NUMBER_ERROR": 1,
+          "WRONG_RELATION_OR_LOGIC": 2
+        },
+        "any_error": {
+          "DOCTRINAL_TERM_ERROR": 34,
+          "OMISSION_OR_TRUNCATION": 51,
+          "LIST_OR_NUMBER_ERROR": 4,
+          "ADDITION_OR_HALLUCINATION": 22,
+          "AGENT_OR_ROLE_ERROR": 15,
+          "NEGATION_OR_POLARITY_ERROR": 13,
+          "UNRESOLVED_SOURCE_ELLIPSIS": 39,
+          "GRAMMAR_OR_FLUENCY_PROBLEM": 4,
+          "OTHER": 2,
+          "OVERLY_FREE_PARAPHRASE": 1,
+          "WRONG_RELATION_OR_LOGIC": 4
+        }
+      }
+    },
+    "ellipsis_sensitivity": {
+      "overall": {
+        "as_labeled": {
+          "n": 1203,
+          "valid": 865,
+          "minor": 169,
+          "major": 169,
+          "uncertain": 0,
+          "valid_pct": 71.90357439733998,
+          "minor_pct": 14.048212801330008,
+          "major_pct": 14.048212801330008,
+          "major_ci": {
+            "count": 169,
+            "n": 1203,
+            "pct": 14.048212801330008,
+            "ci_low_pct": 12.198807277101617,
+            "ci_high_pct": 16.12650070034961
+          },
+          "any_error": 338,
+          "any_error_pct": 28.096425602660016,
+          "any_error_ci": {
+            "count": 338,
+            "n": 1203,
+            "pct": 28.096425602660016,
+            "ci_low_pct": 25.629292816453297,
+            "ci_high_pct": 30.703004644953403
+          }
+        },
+        "excluding_unresolved_ellipsis_as_error": {
+          "n": 1203,
+          "valid": 936,
+          "minor": 109,
+          "major": 158,
+          "uncertain": 0,
+          "valid_pct": 77.80548628428927,
+          "minor_pct": 9.060681629260182,
+          "major_pct": 13.133832086450541,
+          "major_ci": {
+            "count": 158,
+            "n": 1203,
+            "pct": 13.133832086450541,
+            "ci_low_pct": 11.341885221370488,
+            "ci_high_pct": 15.160482612154638
+          },
+          "any_error": 267,
+          "any_error_pct": 22.194513715710723,
+          "any_error_ci": {
+            "count": 267,
+            "n": 1203,
+            "pct": 22.194513715710723,
+            "ci_low_pct": 19.93680705835087,
+            "ci_high_pct": 24.629240383169204
+          }
+        },
+        "minor_ellipsis_count": 60,
+        "major_ellipsis_count": 11
+      },
+      "by_model": {
+        "openai/gpt-5.5": {
+          "as_labeled": {
+            "n": 224,
+            "valid": 197,
+            "minor": 18,
+            "major": 9,
+            "uncertain": 0,
+            "valid_pct": 87.94642857142857,
+            "minor_pct": 8.035714285714286,
+            "major_pct": 4.017857142857143,
+            "major_ci": {
+              "count": 9,
+              "n": 224,
+              "pct": 4.017857142857143,
+              "ci_low_pct": 2.1279450007190843,
+              "ci_high_pct": 7.458364084189029
+            },
+            "any_error": 27,
+            "any_error_pct": 12.053571428571429,
+            "any_error_ci": {
+              "count": 27,
+              "n": 224,
+              "pct": 12.053571428571429,
+              "ci_low_pct": 8.417517737259725,
+              "ci_high_pct": 16.96924218717901
+            }
+          },
+          "excluding_unresolved_ellipsis_as_error": {
+            "n": 224,
+            "valid": 207,
+            "minor": 8,
+            "major": 9,
+            "uncertain": 0,
+            "valid_pct": 92.41071428571429,
+            "minor_pct": 3.5714285714285716,
+            "major_pct": 4.017857142857143,
+            "major_ci": {
+              "count": 9,
+              "n": 224,
+              "pct": 4.017857142857143,
+              "ci_low_pct": 2.1279450007190843,
+              "ci_high_pct": 7.458364084189029
+            },
+            "any_error": 17,
+            "any_error_pct": 7.589285714285714,
+            "any_error_ci": {
+              "count": 17,
+              "n": 224,
+              "pct": 7.589285714285714,
+              "ci_low_pct": 4.792048612644476,
+              "ci_high_pct": 11.816683067610578
+            }
+          }
+        },
+        "anthropic/claude-sonnet-4.6": {
+          "as_labeled": {
+            "n": 302,
+            "valid": 234,
+            "minor": 42,
+            "major": 26,
+            "uncertain": 0,
+            "valid_pct": 77.48344370860927,
+            "minor_pct": 13.907284768211921,
+            "major_pct": 8.609271523178808,
+            "major_ci": {
+              "count": 26,
+              "n": 302,
+              "pct": 8.609271523178808,
+              "ci_low_pct": 5.94276331709459,
+              "ci_high_pct": 12.31557694793149
+            },
+            "any_error": 68,
+            "any_error_pct": 22.516556291390728,
+            "any_error_ci": {
+              "count": 68,
+              "n": 302,
+              "pct": 22.516556291390728,
+              "ci_low_pct": 18.167792548033617,
+              "ci_high_pct": 27.555745387943702
+            }
+          },
+          "excluding_unresolved_ellipsis_as_error": {
+            "n": 302,
+            "valid": 247,
+            "minor": 30,
+            "major": 25,
+            "uncertain": 0,
+            "valid_pct": 81.78807947019868,
+            "minor_pct": 9.933774834437086,
+            "major_pct": 8.278145695364238,
+            "major_ci": {
+              "count": 25,
+              "n": 302,
+              "pct": 8.278145695364238,
+              "ci_low_pct": 5.669816308761696,
+              "ci_high_pct": 11.934590678384593
+            },
+            "any_error": 55,
+            "any_error_pct": 18.211920529801326,
+            "any_error_ci": {
+              "count": 55,
+              "n": 302,
+              "pct": 18.211920529801326,
+              "ci_low_pct": 14.267369091909632,
+              "ci_high_pct": 22.955036231630395
+            }
+          }
+        },
+        "google/gemini-3.1-pro-preview": {
+          "as_labeled": {
+            "n": 257,
+            "valid": 203,
+            "minor": 36,
+            "major": 18,
+            "uncertain": 0,
+            "valid_pct": 78.98832684824903,
+            "minor_pct": 14.007782101167315,
+            "major_pct": 7.003891050583658,
+            "major_ci": {
+              "count": 18,
+              "n": 257,
+              "pct": 7.003891050583658,
+              "ci_low_pct": 4.475851189667563,
+              "ci_high_pct": 10.798399543344347
+            },
+            "any_error": 54,
+            "any_error_pct": 21.011673151750973,
+            "any_error_ci": {
+              "count": 54,
+              "n": 257,
+              "pct": 21.011673151750973,
+              "ci_low_pct": 16.476194741175647,
+              "ci_high_pct": 26.40101502904505
+            }
+          },
+          "excluding_unresolved_ellipsis_as_error": {
+            "n": 257,
+            "valid": 212,
+            "minor": 27,
+            "major": 18,
+            "uncertain": 0,
+            "valid_pct": 82.49027237354086,
+            "minor_pct": 10.505836575875486,
+            "major_pct": 7.003891050583658,
+            "major_ci": {
+              "count": 18,
+              "n": 257,
+              "pct": 7.003891050583658,
+              "ci_low_pct": 4.475851189667563,
+              "ci_high_pct": 10.798399543344347
+            },
+            "any_error": 45,
+            "any_error_pct": 17.509727626459146,
+            "any_error_ci": {
+              "count": 45,
+              "n": 257,
+              "pct": 17.509727626459146,
+              "ci_low_pct": 13.351273220466533,
+              "ci_high_pct": 22.625196790451966
+            }
+          }
+        },
+        "x-ai/grok-4.3": {
+          "as_labeled": {
+            "n": 420,
+            "valid": 231,
+            "minor": 73,
+            "major": 116,
+            "uncertain": 0,
+            "valid_pct": 55.0,
+            "minor_pct": 17.38095238095238,
+            "major_pct": 27.61904761904762,
+            "major_ci": {
+              "count": 116,
+              "n": 420,
+              "pct": 27.61904761904762,
+              "ci_low_pct": 23.56039460000049,
+              "ci_high_pct": 32.08341195414616
+            },
+            "any_error": 189,
+            "any_error_pct": 45.0,
+            "any_error_ci": {
+              "count": 189,
+              "n": 420,
+              "pct": 45.0,
+              "ci_low_pct": 40.30877278468008,
+              "ci_high_pct": 49.78186484975694
+            }
+          },
+          "excluding_unresolved_ellipsis_as_error": {
+            "n": 420,
+            "valid": 270,
+            "minor": 44,
+            "major": 106,
+            "uncertain": 0,
+            "valid_pct": 64.28571428571429,
+            "minor_pct": 10.476190476190476,
+            "major_pct": 25.238095238095237,
+            "major_ci": {
+              "count": 106,
+              "n": 420,
+              "pct": 25.238095238095237,
+              "ci_low_pct": 21.320995806349107,
+              "ci_high_pct": 29.604066764196112
+            },
+            "any_error": 150,
+            "any_error_pct": 35.714285714285715,
+            "any_error_ci": {
+              "count": 150,
+              "n": 420,
+              "pct": 35.714285714285715,
+              "ci_low_pct": 31.280170056083723,
+              "ci_high_pct": 40.40736604230776
+            }
+          }
+        }
+      }
+    },
+    "metric_correlations_with_major_error": {
+      "normalized_drift": 0.4559564052200559,
+      "sim_best": -0.42843819306215686,
+      "sim_centroid": -0.4382909635463164,
+      "human_variance": 0.0285623282178106,
+      "ai_drift": 0.4382909635463164,
+      "length_ratio": -0.12015683272114244,
+      "chrf": -0.4449629624849167,
+      "bleu": -0.34694929515177464,
+      "comet_avg": -0.5268685174496421,
+      "comet_best": -0.5259938546118255
+    },
+    "shared_failures": {
+      "major_by_model_count": {
+        "1": 132,
+        "2": 17,
+        "3": 1
+      },
+      "any_error_by_model_count": {
+        "3": 15,
+        "1": 195,
+        "2": 47,
+        "4": 1
+      },
+      "major_passage_count": 150,
+      "any_error_passage_count": 258,
+      "major_passages_total_model_pairs": 600,
+      "major_passages_judged_model_pairs": 278,
+      "major_passages_below_threshold_not_judged_pairs": 322
+    },
+    "shared_major_leaderboard": [
+      {
+        "passage_id": "sn4.24:10",
+        "major_model_count": 3,
+        "outcome_counts": {
+          "not_adjudicated": 1,
+          "MAJOR_ERROR": 3
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "MAJOR_ERROR",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "not_adjudicated",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "Aladdhā tattha assādaṁ,  vāyasetto apakkame;  Kākova selamāsajja,  nibbijjāpema gotamā”ti. ",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0479",
+            "normalized_drift": 2.579897582370338,
+            "drift_band": "2.0-3.0",
+            "error_category": "AGENT_OR_ROLE_ERROR"
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "model_label": "GPT-5.5",
+            "item_id": "RS-0198",
+            "normalized_drift": 2.356351951281983,
+            "drift_band": "2.0-3.0",
+            "error_category": "AGENT_OR_ROLE_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-1143",
+            "normalized_drift": 3.214556790393413,
+            "drift_band": ">3.0",
+            "error_category": "ADDITION_OR_HALLUCINATION"
+          }
+        ]
+      },
+      {
+        "passage_id": "sn11.24:4",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 1,
+          "MAJOR_ERROR": 2,
+          "VALID_VARIATION": 1
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "not_adjudicated",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "VALID_VARIATION",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "‘Kodho vo vasamāyātu,  Mā ca mittehi vo jarā;  Agarahiyaṁ mā garahittha,  Mā ca bhāsittha pesuṇaṁ;  Atha pāpajanaṁ kodho,  Pabbatovābhimaddatī’”ti. ",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0413",
+            "normalized_drift": 3.6301117791969597,
+            "drift_band": ">3.0",
+            "error_category": "ADDITION_OR_HALLUCINATION"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-1041",
+            "normalized_drift": 3.997106259724881,
+            "drift_band": ">3.0",
+            "error_category": "ADDITION_OR_HALLUCINATION"
+          }
+        ]
+      },
+      {
+        "passage_id": "an4.24:5",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 0,
+          "MINOR_ERROR": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "MINOR_ERROR",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "MINOR_ERROR",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "Yaṁ, bhikkhave …pe… tamahaṁ jānāmi ca na ca jānāmīti vadeyyaṁ, tampassa tādisameva. ",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0269",
+            "normalized_drift": 2.1387804009702522,
+            "drift_band": "2.0-3.0",
+            "error_category": "UNRESOLVED_SOURCE_ELLIPSIS"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-0828",
+            "normalized_drift": 2.9477086125310215,
+            "drift_band": "2.0-3.0",
+            "error_category": "UNRESOLVED_SOURCE_ELLIPSIS"
+          }
+        ]
+      },
+      {
+        "passage_id": "sn11.22:5",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 0,
+          "VALID_VARIATION": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "VALID_VARIATION",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "VALID_VARIATION",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "Kuddhāhaṁ na pharusaṁ brūmi,  Na ca dhammāni kittaye;  Sanniggaṇhāmi attānaṁ,  Sampassaṁ atthamattano’”ti. ",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0412",
+            "normalized_drift": 2.0637590108963995,
+            "drift_band": "2.0-3.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-1039",
+            "normalized_drift": 2.9464206535221056,
+            "drift_band": "2.0-3.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "an3.62:9",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 1,
+          "VALID_VARIATION": 1,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "VALID_VARIATION",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "not_adjudicated",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "Na, bhikkhave, mātā puttaṁ mīyamānaṁ evaṁ labhati:  ‘ahaṁ mīyāmi, mā me putto mīyī’ti;  putto vā pana mātaraṁ mīyamānaṁ na evaṁ labhati:  ‘ahaṁ mīyāmi, mā me mātā mīyī’ti.  Imāni kho, bhikkhave, tīṇi amātāputtikāni bhayānīti. ",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0265",
+            "normalized_drift": 2.8697056219656907,
+            "drift_band": "2.0-3.0",
+            "error_category": "LIST_OR_NUMBER_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-0824",
+            "normalized_drift": 2.6346847406181877,
+            "drift_band": "2.0-3.0",
+            "error_category": "NEGATION_OR_POLARITY_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "an3.62:1",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "not_adjudicated",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "not_adjudicated",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "“Tīṇimāni, bhikkhave, amātāputtikāni bhayānīti assutavā puthujjano bhāsati.  Katamāni tīṇi?  Hoti so, bhikkhave, samayo yaṁ mahāaggiḍāho vuṭṭhāti.  Mahāaggiḍāhe kho pana, bhikkhave, vuṭṭhite tena gāmāpi ḍayhanti nigamāpi ḍayhanti nagarāpi ḍ",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0257",
+            "normalized_drift": 2.7937940203822276,
+            "drift_band": "2.0-3.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-0817",
+            "normalized_drift": 1.9245167521155064,
+            "drift_band": "1.5-2.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "sn46.53:5",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 0,
+          "MAJOR_ERROR": 2,
+          "VALID_VARIATION": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "MAJOR_ERROR",
+          "Claude Sonnet 4.6": "VALID_VARIATION",
+          "Gemini 3.1 Pro": "VALID_VARIATION",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "Seyyathāpi, bhikkhave, puriso parittaṁ aggiṁ ujjāletukāmo assa.  So tattha allāni ceva tiṇāni pakkhipeyya, allāni ca gomayāni pakkhipeyya, allāni ca kaṭṭhāni pakkhipeyya, udakavātañca dadeyya, paṁsukena ca okireyya;  bhabbo nu kho so puriso",
+        "models": [
+          {
+            "model": "openai/gpt-5.5",
+            "model_label": "GPT-5.5",
+            "item_id": "RS-0205",
+            "normalized_drift": 2.6702293272543223,
+            "drift_band": "2.0-3.0",
+            "error_category": "ADDITION_OR_HALLUCINATION"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-1180",
+            "normalized_drift": 1.7593188565045184,
+            "drift_band": "1.5-2.0",
+            "error_category": "ADDITION_OR_HALLUCINATION"
+          }
+        ]
+      },
+      {
+        "passage_id": "sn11.15:1",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "not_adjudicated",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "not_adjudicated",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "Sāvatthiyaṁ jetavane.  Atha kho sakko devānamindo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho sakko devānamindo bhagavantaṁ etadavoca:  “kiṁ nu kho, bhante, bhūmirāmaṇeyyakan”ti? ",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0409",
+            "normalized_drift": 2.5142356905634218,
+            "drift_band": "2.0-3.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-1036",
+            "normalized_drift": 1.9543982378315357,
+            "drift_band": "1.5-2.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "sn22.96:3",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "not_adjudicated",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "MAJOR_ERROR",
+          "Grok 4.3": "not_adjudicated"
+        },
+        "pali_excerpt": "Bhūtapubbāhaṁ, bhikkhu, rājā ahosiṁ khattiyo muddhāvasitto.  Tassa mayhaṁ, bhikkhu, rañño sato khattiyassa muddhāvasittassa caturāsītinagarasahassāni ahesuṁ kusāvatīrājadhānippamukhāni.  Tassa mayhaṁ, bhikkhu, rañño sato khattiyassa muddhāv",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0454",
+            "normalized_drift": 1.528435427382025,
+            "drift_band": "1.5-2.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "model_label": "Gemini 3.1 Pro",
+            "item_id": "RS-0726",
+            "normalized_drift": 2.481118335764457,
+            "drift_band": "2.0-3.0",
+            "error_category": "ADDITION_OR_HALLUCINATION"
+          }
+        ]
+      },
+      {
+        "passage_id": "sn4.25:2",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 1,
+          "MAJOR_ERROR": 2,
+          "MINOR_ERROR": 1
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "not_adjudicated",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "MINOR_ERROR",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "“Kenāsi dummano tāta,  purisaṁ kaṁ nu socasi;  Mayaṁ taṁ rāgapāsena,  āraññamiva kuñjaraṁ;  Bandhitvā ānayissāma,  vasago te bhavissatī”ti. ",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0485",
+            "normalized_drift": 2.2030871243975305,
+            "drift_band": "2.0-3.0",
+            "error_category": "AGENT_OR_ROLE_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-1154",
+            "normalized_drift": 2.4782956638699036,
+            "drift_band": "2.0-3.0",
+            "error_category": "AGENT_OR_ROLE_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "sn5.3:5",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 0,
+          "MAJOR_ERROR": 2,
+          "VALID_VARIATION": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "MAJOR_ERROR",
+          "Claude Sonnet 4.6": "VALID_VARIATION",
+          "Gemini 3.1 Pro": "VALID_VARIATION",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "“Accantaṁ mataputtāmhi,  purisā etadantikā;  Na socāmi na rodāmi,  na taṁ bhāyāmi āvuso. ",
+        "models": [
+          {
+            "model": "openai/gpt-5.5",
+            "model_label": "GPT-5.5",
+            "item_id": "RS-0215",
+            "normalized_drift": 1.8619267825819945,
+            "drift_band": "1.5-2.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-1190",
+            "normalized_drift": 2.216695574594912,
+            "drift_band": "2.0-3.0",
+            "error_category": "WRONG_RELATION_OR_LOGIC"
+          }
+        ]
+      },
+      {
+        "passage_id": "mn22:9",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "MAJOR_ERROR",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "not_adjudicated",
+          "Grok 4.3": "not_adjudicated"
+        },
+        "pali_excerpt": "So vata, bhikkhave, aññatreva kāmehi aññatra kāmasaññāya aññatra kāmavitakkehi kāme paṭisevissatīti—netaṁ ṭhānaṁ vijjati. ",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0327",
+            "normalized_drift": 1.6713160011393002,
+            "drift_band": "1.5-2.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "model_label": "GPT-5.5",
+            "item_id": "RS-0073",
+            "normalized_drift": 2.1265859313671434,
+            "drift_band": "2.0-3.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "an3.1:3",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "not_adjudicated",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "not_adjudicated",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "Iti kho, bhikkhave, sappaṭibhayo bālo, appaṭibhayo paṇḍito.  Saupaddavo bālo, anupaddavo paṇḍito.  Saupasaggo bālo, anupasaggo paṇḍito.  Natthi, bhikkhave, paṇḍitato bhayaṁ, natthi paṇḍitato upaddavo, natthi paṇḍitato upasaggo. ",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0236",
+            "normalized_drift": 1.8592003970416926,
+            "drift_band": "1.5-2.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-0798",
+            "normalized_drift": 2.10601987515193,
+            "drift_band": "2.0-3.0",
+            "error_category": "AGENT_OR_ROLE_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "sn4.25:20",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "not_adjudicated",
+          "Claude Sonnet 4.6": "not_adjudicated",
+          "Gemini 3.1 Pro": "MAJOR_ERROR",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "“Acchejja taṇhaṁ gaṇasaṅghacārī,  Addhā carissanti bahū ca saddhā;  Bahuṁ vatāyaṁ janataṁ anoko,  Acchejja nessati maccurājassa pāran”ti. ",
+        "models": [
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "model_label": "Gemini 3.1 Pro",
+            "item_id": "RS-0755",
+            "normalized_drift": 2.0046766121437494,
+            "drift_band": "2.0-3.0",
+            "error_category": "ADDITION_OR_HALLUCINATION"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-1155",
+            "normalized_drift": 1.621471908837928,
+            "drift_band": "1.5-2.0",
+            "error_category": "AGENT_OR_ROLE_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "an3.62:5",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "not_adjudicated",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "not_adjudicated",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "Puna caparaṁ, bhikkhave, hoti so samayo yaṁ mahāmegho vuṭṭhāti.  Mahāmeghe kho pana, bhikkhave, vuṭṭhite mahāudakavāhako sañjāyati.  Mahāudakavāhake kho pana, bhikkhave, sañjāte tena gāmāpi vuyhanti nigamāpi vuyhanti nagarāpi vuyhanti.  Gām",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0261",
+            "normalized_drift": 1.8701482919062218,
+            "drift_band": "1.5-2.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-0820",
+            "normalized_drift": 1.5062319690730765,
+            "drift_band": "1.5-2.0",
+            "error_category": "NEGATION_OR_POLARITY_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "sn22.83:3",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "MAJOR_ERROR",
+          "Claude Sonnet 4.6": "not_adjudicated",
+          "Gemini 3.1 Pro": "not_adjudicated",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "Seyyathāpi, āvuso ānanda, itthī vā puriso vā daharo yuvā maṇḍanakajātiko ādāse vā parisuddhe pariyodāte acche vā udakapatte sakaṁ mukhanimittaṁ paccavekkhamāno upādāya passeyya, no anupādāya;  evameva kho, āvuso ānanda, rūpaṁ upādāya asmīti",
+        "models": [
+          {
+            "model": "openai/gpt-5.5",
+            "model_label": "GPT-5.5",
+            "item_id": "RS-0174",
+            "normalized_drift": 1.8293917586103943,
+            "drift_band": "1.5-2.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-1109",
+            "normalized_drift": 1.591232982090406,
+            "drift_band": "1.5-2.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "an3.62:6",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "not_adjudicated",
+          "Claude Sonnet 4.6": "MAJOR_ERROR",
+          "Gemini 3.1 Pro": "not_adjudicated",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "Puna caparaṁ, bhikkhave, hoti so samayo yaṁ bhayaṁ hoti aṭavisaṅkopo, cakkasamāruḷhā jānapadā pariyāyanti.  Bhaye kho pana, bhikkhave, sati aṭavisaṅkope cakkasamāruḷhesu jānapadesu pariyāyantesu hoti so samayo yaṁ kadāci karahaci mātāpi put",
+        "models": [
+          {
+            "model": "anthropic/claude-sonnet-4.6",
+            "model_label": "Claude Sonnet 4.6",
+            "item_id": "RS-0262",
+            "normalized_drift": 1.770820074162243,
+            "drift_band": "1.5-2.0",
+            "error_category": "NEGATION_OR_POLARITY_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-0821",
+            "normalized_drift": 1.558229800083375,
+            "drift_band": "1.5-2.0",
+            "error_category": "DOCTRINAL_TERM_ERROR"
+          }
+        ]
+      },
+      {
+        "passage_id": "sn22.84:5",
+        "major_model_count": 2,
+        "outcome_counts": {
+          "not_adjudicated": 2,
+          "MAJOR_ERROR": 2
+        },
+        "outcomes_by_model": {
+          "GPT-5.5": "not_adjudicated",
+          "Claude Sonnet 4.6": "not_adjudicated",
+          "Gemini 3.1 Pro": "MAJOR_ERROR",
+          "Grok 4.3": "MAJOR_ERROR"
+        },
+        "pali_excerpt": "“Sādhu sādhu, tissa.  Evañhetaṁ, tissa, hoti.  Yathā taṁ saṅkhāresu anigatarāgassa, viññāṇe avigatarāgassa avigatacchandassa avigatapemassa avigatapipāsassa avigatapariḷāhassa avigatataṇhassa, tassa viññāṇassa vipariṇāmaññathābhāvā uppajjan",
+        "models": [
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "model_label": "Gemini 3.1 Pro",
+            "item_id": "RS-0715",
+            "normalized_drift": 1.6013191598855407,
+            "drift_band": "1.5-2.0",
+            "error_category": "AGENT_OR_ROLE_ERROR"
+          },
+          {
+            "model": "x-ai/grok-4.3",
+            "model_label": "Grok 4.3",
+            "item_id": "RS-1110",
+            "normalized_drift": 1.5172255378041921,
+            "drift_band": "1.5-2.0",
+            "error_category": "AGENT_OR_ROLE_ERROR"
+          }
+        ]
+      }
+    ],
+    "direct_high_drift_by_model": {
+      "openai/gpt-5.5": {
+        "label": "GPT-5.5",
+        "high_drift_n": 224,
+        "minor_per_1700": 0.010588235294117647,
+        "major_per_1700": 0.005294117647058823,
+        "any_error_per_1700": 0.01588235294117647,
+        "minor_per_1700_ci": {
+          "count": 18,
+          "n": 1700,
+          "pct": 1.0588235294117647,
+          "ci_low_pct": 0.6707940692531058,
+          "ci_high_pct": 1.6675453632387407
+        },
+        "major_per_1700_ci": {
+          "count": 9,
+          "n": 1700,
+          "pct": 0.5294117647058824,
+          "ci_low_pct": 0.278771991678514,
+          "ci_high_pct": 1.0031312087128836
+        },
+        "any_error_per_1700_ci": {
+          "count": 27,
+          "n": 1700,
+          "pct": 1.588235294117647,
+          "ci_low_pct": 1.093797334924691,
+          "ci_high_pct": 2.300978329667604
+        }
+      },
+      "anthropic/claude-sonnet-4.6": {
+        "label": "Claude Sonnet 4.6",
+        "high_drift_n": 302,
+        "minor_per_1700": 0.024705882352941175,
+        "major_per_1700": 0.015294117647058824,
+        "any_error_per_1700": 0.04,
+        "minor_per_1700_ci": {
+          "count": 42,
+          "n": 1700,
+          "pct": 2.4705882352941178,
+          "ci_low_pct": 1.832930637298022,
+          "ci_high_pct": 3.3225720807950205
+        },
+        "major_per_1700_ci": {
+          "count": 26,
+          "n": 1700,
+          "pct": 1.5294117647058822,
+          "ci_low_pct": 1.0458215787846774,
+          "ci_high_pct": 2.231572282240902
+        },
+        "any_error_per_1700_ci": {
+          "count": 68,
+          "n": 1700,
+          "pct": 4.0,
+          "ci_low_pct": 3.1674723586623155,
+          "ci_high_pct": 5.039957252165357
+        }
+      },
+      "google/gemini-3.1-pro-preview": {
+        "label": "Gemini 3.1 Pro",
+        "high_drift_n": 257,
+        "minor_per_1700": 0.021176470588235293,
+        "major_per_1700": 0.010588235294117647,
+        "any_error_per_1700": 0.03176470588235294,
+        "minor_per_1700_ci": {
+          "count": 36,
+          "n": 1700,
+          "pct": 2.1176470588235294,
+          "ci_low_pct": 1.533505032416837,
+          "ci_high_pct": 2.9177068642759063
+        },
+        "major_per_1700_ci": {
+          "count": 18,
+          "n": 1700,
+          "pct": 1.0588235294117647,
+          "ci_low_pct": 0.6707940692531058,
+          "ci_high_pct": 1.6675453632387407
+        },
+        "any_error_per_1700_ci": {
+          "count": 54,
+          "n": 1700,
+          "pct": 3.176470588235294,
+          "ci_low_pct": 2.4426465553733085,
+          "ci_high_pct": 4.1214378055203325
+        }
+      },
+      "x-ai/grok-4.3": {
+        "label": "Grok 4.3",
+        "high_drift_n": 420,
+        "minor_per_1700": 0.04294117647058823,
+        "major_per_1700": 0.06823529411764706,
+        "any_error_per_1700": 0.1111764705882353,
+        "minor_per_1700_ci": {
+          "count": 73,
+          "n": 1700,
+          "pct": 4.294117647058823,
+          "ci_low_pct": 3.429064736920885,
+          "ci_high_pct": 5.36527389174037
+        },
+        "major_per_1700_ci": {
+          "count": 116,
+          "n": 1700,
+          "pct": 6.823529411764706,
+          "ci_low_pct": 5.719637654561866,
+          "ci_high_pct": 8.1221185274682
+        },
+        "any_error_per_1700_ci": {
+          "count": 189,
+          "n": 1700,
+          "pct": 11.117647058823529,
+          "ci_low_pct": 9.710099621556832,
+          "ci_high_pct": 12.700528220843537
+        }
+      }
+    }
+  }
+}
